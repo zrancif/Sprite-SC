@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="title-bar">
+        <img id="logo" src="../media/logo.svg" alt="Logo">
+        <img id="prof" src="../media/profile.svg" alt="Profile">
+    </div>
+    
+    <div id="homepage">
+        <button id="new_sprite">New Sprite</button>
+        <button id="setting">Setting</button>
+    </div>
+
+    <div id="editor">
+        <canvas id="canvas" height="500px" width="500px" ></canvas>
+        <div id="editor-menu"></div>
+        <canvas id="sheet-cvs" height="300px" width="300px"></canvas>
+        <div id="color-picker-group">
+            <div class="color-picker-item">
+                <label for="base">Base</label>
+                <input type="color" id="base" value="#ffffff">
+            </div>
+            <div class="color-picker-item">
+                <label for="hair">Hair</label>
+                <input type="color" id="hair" value="#ffffff">
+            </div>
+            <div class="color-picker-item">
+                <label for="shirt">Shirt</label>
+                <input type="color" id="shirt" value="#ffffff">
+            </div>
+            <div class="color-picker-item">
+                <label for="pants">Pants</label>
+                <input type="color" id="pants" value="#ffffff">
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>

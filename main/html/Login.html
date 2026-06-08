@@ -1,0 +1,63 @@
+<!-- <!DOCTYPE html> -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>SSC: Login</title>
+</head>
+<body>
+    <div id="login-page">
+        <img src="../media/logo.svg" alt="Logo">
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <div>
+            <button id="login-btn">Login</button>
+            <button id="register-btn">Register</button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('login-btn').addEventListener('click', async () => {
+            const user = document.getElementById('username').value.trim();
+            const pass = document.getElementById('password').value;
+            if (!user || !pass) {
+                alert('Please enter username and password');
+                return;
+            }
+            const res = await fetch('/projects/SSC/main/api/login.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ username: user, password: pass })
+            });
+            const data = await res.json();
+            if (data.success) {
+                alert('Login successful!');
+                window.location.href = 'Home.html';
+            } else {
+                alert('Login failed: ' + data.message);
+            }
+        });
+        document.getElementById('register-btn').addEventListener('click', async () => {
+            const user = document.getElementById('username').value.trim();
+            const pass = document.getElementById('password').value;
+            if (!user || !pass) {
+                alert('Please enter username and password');
+                return;
+            }
+            const res = await fetch('/projects/SSC/main/api/register.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ username: user, password: pass })
+            });
+            const data = await res.json();
+            if (data.success) {
+                alert('Registered! Now login.');
+            } else {
+                alert('Registration failed: ' + data.message);
+            }
+        });
+    </script>
+    
+</body>
+</html>

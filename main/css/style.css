@@ -1,0 +1,284 @@
+:root{
+    /* Colors */
+    --base-color: #EFEFEF;
+    --color-1: #79AE6F;
+    --color-2: #D65A31;
+    --color-3: #393E46;
+    --color-4: #222831;
+}
+body{
+    margin: 0 auto;
+    background-color: var(--base-color);
+}
+#login-page{
+    margin: 150px auto;
+    font-size: 32px;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    img{
+        margin-bottom: 60px;
+        transform: scale(0.85);
+    }
+    input{
+        height: 24px;
+        width: 100%;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: bold;
+        border: solid 2px var(--color-3);
+        background-color: var(--base-color);
+        border-radius: 12px;
+        color: var(--color-4);
+        margin-bottom: 14px;
+        padding: 25px;
+        box-sizing: border-box;
+        font-size: 0.85em;
+    }
+    div{
+        padding-left: 0;
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        flex-direction: row;
+    }
+    button{
+        color: var(--base-color);
+        border: none;
+        padding: 12px 36px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        text-transform: uppercase;
+        border-radius: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 0.8em;
+    }
+    #register-btn{
+        background-color: var(--color-2);
+    }
+    #login-btn{
+        background-color: var(--color-3);
+    }
+}
+    
+
+
+#title-bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 1vw;
+    img{
+        height: 50px;
+        width: auto;
+    }
+}
+
+#homepage{
+    position: absolute;
+    inset: 25vh auto auto 15%;
+    transform: translate(-50%,-50%);
+    width: 10vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+
+    button{
+        border: none;
+        background-color: var(--color-3);
+        border-radius: 10px;
+        height: 30px;
+        width: 300px;
+        color: var(--base-color);
+        font-size: 1em;
+        font-weight: bold;
+        
+    }
+    button:hover, button:checked{
+        background-color: var(--color-2);
+    }
+}
+
+#editor{
+    #canvas{
+        border: var(--color-4) solid 5px;
+        position: absolute;
+        inset: 18vh auto auto 30vw;
+        image-rendering: pixelated;
+    }
+    #editor-menu{
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: bold;
+        height: max-content;
+        width: 280px;
+        position: absolute;
+        inset: 38vh auto auto 60px;
+        border-radius: 25px 0px 25px 0px;
+        padding: 20px;
+        border: var(--color-4) solid 5px;
+        align-items: center;
+        justify-items: center;
+    }
+    
+    #labelName{
+        background-color: var(--color-3);
+        color: var(--base-color);
+    }
+    
+    .sprite-category{
+        background-color: var(--color-3);
+        color: var(--base-color);
+        margin: 15px;
+        width: fit-content;
+        border-radius: 25px;
+    }
+    
+    .category-label{
+        display: inline-block;
+        width: 150px;
+        text-align: center;
+        font-weight: bold;
+        color: var(--base-color);
+    }
+    
+    .arrow-btn{
+        padding: 5px 15px;
+        font-size: 1em;
+        border: 2px solid var(--color-3);
+        background-color: var(--base-color);
+        border-radius: 5px;
+        cursor: pointer;
+        color: var(--color-4);
+    }
+    #submit-btn{
+        background-color: var(--color-1);
+        color: var(--base-color);
+        font-weight: bold;
+        font-size: 1em;
+        border: var(--color-3) solid 2px;
+        border-radius: 20px;
+        padding: 5px 50px;
+        float: inline-end;
+        cursor: pointer;
+    }
+    
+    #sheet-cvs{
+        border: var(--color-4) solid 5px;
+        position: absolute;
+        inset: 16vh auto auto 72vw;
+        transform: scale(0.90);
+        image-rendering: pixelated;
+    }
+
+    #color-picker-group{
+        position: absolute;
+        inset: 56vh auto auto 70.5vw;
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 18px;
+        border-radius: 25px 0px 25px 0px;
+        border: var(--color-4) solid 5px;
+        background-color: var(--base-color);
+    }
+
+    .color-picker-item{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .color-picker-item label{
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: bold;
+        color: var(--color-4);
+        min-width: 50px;
+    }
+
+    .color-picker-item input[type="color"]{
+        -webkit-appearance: none;
+        appearance: none;
+        width: 40px;
+        height: 32px;
+        border: 2px solid var(--color-3);
+        border-radius: 8px;
+        cursor: pointer;
+        background: transparent;
+        padding: 0;
+    }
+
+    .color-picker-item input[type="color"]::-webkit-color-swatch-wrapper{
+        padding: 3px;
+    }
+
+    .color-picker-item input[type="color"]::-webkit-color-swatch{
+        border-radius: 4px;
+        border: none;
+    }
+
+    .color-picker-item input[type="color"]::-moz-color-swatch{
+        border-radius: 4px;
+        border: none;
+    }
+}
+
+#Credits{
+    font-family: 'Courier New', Courier, monospace;
+    padding: 40px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#Credits h3{
+    color: var(--color-3);
+    border-bottom: 2px solid var(--color-2);
+    padding-bottom: 8px;
+}
+
+#Credits hr{
+    border: none;
+    border-top: 2px solid var(--color-3);
+    margin: 16px 0;
+}
+
+#Credits p{
+    font-size: 18px;
+    margin: 10px 0;
+    color: var(--color-4);
+}
+
+#Credits a{
+    color: var(--color-2);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#Credits a:hover{
+    text-decoration: underline;
+}
+
+#back-btn:hover{
+        background: var(--color-2);
+    }
+
+#login-back{
+    margin-top: 24px;
+    padding: 10px 24px;
+    background: var(--color-3);
+    color: var(--base-color);
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#login-back:hover{
+    background: var(--color-2);
+}
